@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Теннисный платформер | Гигантские клюшки | Уровни +1/-1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="stats">
+                <div class="stat-block"><span class="stat-label">⭐ МОЙ УРОВЕНЬ</span><span id="playerLevelValue" class="stat-value level-value">1</span></div>
+                <div class="stat-block"><span class="stat-label">🎯 НУЖНО</span><span id="targetLevelValue" class="stat-value">10</span></div>
+                <div class="stat-block"><span class="stat-label">⚡ СКОРОСТЬ</span><span id="speedValue" class="stat-value">4.0</span></div>
+                <div class="stat-block"><span class="stat-label">⏱️ ВРЕМЯ</span><span id="timerValue" class="stat-value">02:00</span></div>
+                <div class="stat-block"><span class="stat-label">💰 МОНЕТЫ</span><span id="moneyValue" class="stat-value money-value">0</span></div>
+            </div>
+            <div class="controls-info">🖱️ Мышь: двигай игрока | Клик/тап → удар | +1 уровень за отскок | -1 если пропустил</div>
+        </div>
+
+        <canvas id="gameCanvas" width="1000" height="550" style="width:100%; max-width:1000px; aspect-ratio:1000/550"></canvas>
+
+        <div class="action-bar">
+            <button id="resetBtn" class="action-btn">🔄 Новая игра (сброс денег)</button>
+            <button id="restartWithBonus" class="action-btn">⭐ Перезапустить (сохранить деньги)</button>
+        </div>
+
+        <div class="shop-panel">
+            <div class="shop-title">🛒 КОСМЕТИЧЕСКИЙ МАГАЗИН (покупка навсегда) 🛒</div>
+            <div class="shop-items" id="shopItemsContainer"></div>
+            <div class="info-text">
+                💡 После 2 минут боя: если уровень >= 10 → ПОБЕДА (+150 монет), иначе ПОРАЖЕНИЕ!<br>
+                🏒 ГИГАНТСКИЕ КРУЖКИ на палках! Каждый твой удар даёт +1 уровень, каждый пропуск -1 уровень.
+            </div>
+        </div>
+        <div class="info-text">
+            🔥 ПРАВИЛА: отбил мяч → +1 уровень. Пропустил (мяч улетел за твою линию) → -1 уровень.<br>
+            ✨ Покупай кепки, форму, боты, клюшки с эффектами — всё остаётся навсегда!
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
